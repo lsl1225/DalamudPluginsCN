@@ -10,8 +10,8 @@
     "CanUnloadAsync": false,
     "Punchline": "Refresh Party Finder like web browsers!",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/lsl1225/DalamudPluginsCN/master/RefreshWay/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/lsl1225/DalamudPluginsCN/master/RefreshWay/latest.zip"
+    "DownloadLinkInstall": "https://github.com/lsl1225/RefreshWay/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/lsl1225/RefreshWay/releases/latest/download/latest.zip"
   },
   {
     "Author": "Loskh, lsl1225",
