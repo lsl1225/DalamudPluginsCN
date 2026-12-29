@@ -1,16 +1,17 @@
 [
   {
     "Author": "lsl1225",
-    "Name": "Matcha Tweaks",
-    "InternalName": "MatchaTweaks",
-    "AssemblyVersion": "7.5.0.0",
-    "Description": "Various QoL changes",
+    "Name": "RefreshWay",
+    "InternalName": "RefreshWay",
+    "AssemblyVersion": "7.5.8.0",
+    "Description": "Now you can press F5 to refresh party finder.",
+    "RepoUrl": "https://github.com/lsl1225/RefreshWay",
     "DalamudApiLevel": 15,
     "CanUnloadAsync": false,
-    "Punchline": "Various QoL changes",
-    "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/lsl1225/DalamudPluginsCN/master/MatchaTweaks/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/lsl1225/DalamudPluginsCN/master/MatchaTweaks/latest.zip"
+    "Punchline": "Refresh Party Finder like web browsers!",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/lsl1225/DalamudPluginsCN/master/RefreshWay/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/lsl1225/DalamudPluginsCN/master/RefreshWay/latest.zip"
   },
   {
     "Author": "Loskh, lsl1225",
